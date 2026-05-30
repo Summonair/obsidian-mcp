@@ -1,0 +1,52 @@
+{
+  "name": "@summonair/obsidian-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Obsidian — read/write vault notes and auto-log Claude sessions as structured markdown",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "obsidian-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "obsidian",
+    "claude",
+    "model-context-protocol",
+    "vault",
+    "notes",
+    "markdown"
+  ],
+  "author": "Summonair",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Summonair/obsidian-mcp.git"
+  },
+  "homepage": "https://github.com/Summonair/obsidian-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Summonair/obsidian-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
+}
